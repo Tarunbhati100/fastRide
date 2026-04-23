@@ -1,6 +1,6 @@
 # Fast Ride
 
-Fast Ride is an Expo React Native ride-booking app inspired by the Ryde Uber Clone App Figma design. It includes onboarding, authentication, destination search, live map previews, driver selection, Stripe payment, and ride history.
+Fast Ride is an Expo React Native ride-booking app. It includes onboarding, authentication, destination search, live map previews, driver selection, Stripe payment, and ride history.
 
 ## Features
 
